@@ -1,0 +1,8 @@
+name: Issues workflow
+on: issues
+jobs:
+  info:
+    runs-on: ubuntu-latest
+    steps:
+      - name: outputting context
+        run: echo "${{ toJSON(github) }}"
